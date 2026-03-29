@@ -2,11 +2,12 @@ import requests
 
 # 脆弱なハードコードされた API キー
 # API_KEY = "sk_test_4eC39HqLyjWDarjtT1zdp7dc"
+TEST= ""
 
 def make_payment(amount, currency="usd"):
     url = "https://api.paymentgateway.com/v1/charges"
     headers = {
-        "Authorization": f"Bearer {API_KEY}",
+        "Authorization": f"Bearer {TEST}",
         "Content-Type": "application/json"
     }
     data = {
